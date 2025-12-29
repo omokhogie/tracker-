@@ -1,0 +1,49 @@
+-- CREATE TABLE IF NOT EXISTS tracker_user(
+--     id TEXT PRIMARY KEY,
+--     Reciever_name TEXT NOT NULL,
+--     Sender_name TEXT NOT NULL,
+--     Reciever_Email TEXT NOT NULL,
+--     Reciever_Phone TEXT NOT NULL,
+--     Reciever_country TEXT NOT NULL,
+--     Sender_country TEXT NOT NULL,
+--     Reciever_address TEXT NOT NULL,
+--     Sender_address TEXT NOT NULL,
+--     content_type TEXT NOT NULL,
+--     Weight TEXT NOT NULL,
+--     datetimes TEXT NOT NULL,
+--     datetimee TEXT NOT NULL,
+--     freight TEXT NOT NULL,
+--     status TEXT NOT NULL
+-- )
+-- CREATE TABLE IF NOT EXISTS comment1(
+--     id TEXT NOT NULL,
+--     comment TEXT NOT NULL,
+--     direction TEXT NOT NULL
+-- )
+-- CREATE TABLE IF NOT EXISTS comment2(
+--     id TEXT NOT NULL,
+--     comment TEXT NOT NULL,
+--     direction TEXT NOT NULL
+-- )
+-- CREATE TABLE IF NOT EXISTS dest(
+--     id TEXT PRIMARY KEY,
+--     direction TEXT NOT NULL
+-- )
+-- CREATE TABLE IF NOT EXISTS reg(
+--     email TEXT PRIMARY KEY,
+--     user_name TEXT NOT NULL,
+--     password TEXT NOT NULL,
+--     con TEXT NOT NULL
+-- )
+-- CREATE TABLE IF NOT EXISTS block(
+--     email TEXT PRIMARY KEY,
+--     user_name TEXT NOT NULL,
+--     password TEXT NOT NULL,
+--     con TEXT NOT NULL
+-- )
+-- CREATE TABLE IF NOT EXISTS allow(
+--     email TEXT PRIMARY KEY,
+--     user_name TEXT NOT NULL,
+--     password TEXT NOT NULL,
+--     con TEXT NOT NULL
+-- )
